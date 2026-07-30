@@ -1,0 +1,35 @@
+@use "../../../scss/globals.scss";
+
+.hero-panel-actions {
+  &__action {
+    border: solid 1px globals.$muted-color;
+
+    &--disabled {
+      opacity: 0.5;
+    }
+
+    &--backup {
+      flex-direction: column;
+      gap: 2px;
+      padding: 6px calc(globals.$spacing-unit * 1.5);
+      min-width: 48px;
+    }
+  }
+
+  &__backup-time {
+    font-size: 10px;
+    line-height: 1;
+    color: globals.$muted-color;
+  }
+
+  &__container {
+    display: flex;
+    gap: calc(globals.$spacing-unit * 2);
+  }
+
+  &__separator {
+    width: 1px;
+    background-color: globals.$muted-color;
+    opacity: 0.2;
+  }
+}

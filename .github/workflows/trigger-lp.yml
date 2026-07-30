@@ -1,0 +1,12 @@
+name: Trigger Landing Page Build
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Trigger Landing Page build
+        run: curl --location --request POST '${{ secrets.LP_TRIGGER_DEPLOY_URL }}'
